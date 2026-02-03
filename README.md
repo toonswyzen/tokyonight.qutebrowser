@@ -28,4 +28,4 @@ A [qutebrowser](https://qutebrowser.org/) theme using the [Tokyo Night](https://
 | ![#bb9af7](https://placehold.co/15x15/bb9af7/bb9af7.png) | `#bb9af7` | Special elements |
 
 ## Credits
-Credits go to the original creater of the Tokyo Night theme.
+Credits go to the original creator of the Tokyo Night theme.

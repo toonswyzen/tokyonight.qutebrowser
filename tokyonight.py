@@ -6,49 +6,29 @@
 #    config.source('~/.qutebrowser/tokyonight.py')
 # 3. Restart qutebrowser or run :config-source
 
-# Tokyo Night Night palette
+# Tokyo Night Night palette (colors based on folke/tokyonight.nvim)
 bg = "#1a1b26"
 bg_dark = "#16161e"
 bg_highlight = "#292e42"
 bg_popup = "#16161e"
-bg_search = "#3d59a1"
 bg_statusline = "#16161e"
-bg_sidebar = "#16161e"
-bg_float = "#16161e"
 bg_visual = "#364a82"
+black = "#15161e"
+blue = "#7aa2f7"
 border = "#15161e"
 border_highlight = "#27a1b9"
-black = "#15161e"
-comment = "#565f89"
 cyan = "#7dcfff"
 dark3 = "#545c7e"
 dark5 = "#737aa2"
 error = "#db4b4b"
 fg = "#c0caf5"
-fg_dark = "#a9b1d6"
-fg_float = "#c0caf5"
 fg_gutter = "#3b4261"
-fg_sidebar = "#a9b1d6"
 green = "#9ece6a"
 green1 = "#73daca"
-green2 = "#41a6b5"
-hint = "#1abc9c"
 info = "#0db9d7"
-blue = "#7aa2f7"
-blue0 = "#3d59a1"
-blue1 = "#2ac3de"
-blue2 = "#0db9d7"
-blue5 = "#89ddff"
-blue6 = "#b4f9f8"
-blue7 = "#394b70"
 magenta = "#bb9af7"
-magenta2 = "#ff007c"
 orange = "#ff9e64"
 purple = "#9d7cd8"
-red = "#f7768e"
-red1 = "#db4b4b"
-teal = "#1abc9c"
-terminal_black = "#414868"
 warning = "#e0af68"
 yellow = "#e0af68"
 
@@ -117,20 +97,20 @@ c.colors.prompts.selected.fg = fg
 # Statusbar
 c.colors.statusbar.normal.fg = blue
 c.colors.statusbar.normal.bg = bg_statusline
-c.colors.statusbar.insert.fg = bg
-c.colors.statusbar.insert.bg = green
-c.colors.statusbar.passthrough.fg = bg
-c.colors.statusbar.passthrough.bg = blue
-c.colors.statusbar.private.fg = bg
-c.colors.statusbar.private.bg = purple
+c.colors.statusbar.insert.fg = green  
+c.colors.statusbar.insert.bg = bg_highlight  
+c.colors.statusbar.passthrough.fg = blue
+c.colors.statusbar.passthrough.bg = bg_highlight
+c.colors.statusbar.private.fg = purple
+c.colors.statusbar.private.bg = bg_highlight
 c.colors.statusbar.command.fg = fg
 c.colors.statusbar.command.bg = bg_statusline
-c.colors.statusbar.command.private.fg = fg
-c.colors.statusbar.command.private.bg = bg_statusline
-c.colors.statusbar.caret.fg = bg
-c.colors.statusbar.caret.bg = purple
-c.colors.statusbar.caret.selection.fg = bg
-c.colors.statusbar.caret.selection.bg = blue
+c.colors.statusbar.command.private.fg = purple
+c.colors.statusbar.command.private.bg = bg_highlight
+c.colors.statusbar.caret.fg = magenta
+c.colors.statusbar.caret.bg = bg_highlight
+c.colors.statusbar.caret.selection.fg = cyan
+c.colors.statusbar.caret.selection.bg = bg_highlight
 c.colors.statusbar.progress.bg = blue
 c.colors.statusbar.url.fg = fg
 c.colors.statusbar.url.error.fg = error
@@ -152,19 +132,14 @@ c.colors.tabs.pinned.even.bg = bg_highlight
 c.colors.tabs.pinned.even.fg = dark3
 c.colors.tabs.pinned.odd.bg = bg_highlight
 c.colors.tabs.pinned.odd.fg = dark3
-c.colors.tabs.pinned.selected.even.fg = bg_dark
-c.colors.tabs.pinned.selected.even.bg = blue
-c.colors.tabs.pinned.selected.odd.fg = bg_dark
-c.colors.tabs.pinned.selected.odd.bg = blue
-c.colors.tabs.selected.odd.fg = bg_dark
-c.colors.tabs.selected.odd.bg = blue
-c.colors.tabs.selected.even.fg = bg_dark
-c.colors.tabs.selected.even.bg = blue
-
-# Webpage
-c.colors.webpage.bg = bg
-c.colors.webpage.preferred_color_scheme = "dark"
-c.colors.webpage.darkmode.enabled = True
+c.colors.tabs.pinned.selected.even.fg = bg
+c.colors.tabs.pinned.selected.even.bg = magenta
+c.colors.tabs.pinned.selected.odd.fg = bg
+c.colors.tabs.pinned.selected.odd.bg = magenta
+c.colors.tabs.selected.odd.fg = bg
+c.colors.tabs.selected.odd.bg = magenta
+c.colors.tabs.selected.even.fg = bg
+c.colors.tabs.selected.even.bg = magenta
 
 # Tooltips
 c.colors.tooltip.bg = bg_popup
